@@ -1,5 +1,149 @@
-Employee Name,Probability,Risk Level,Priority,HR Owner,Timestamp
-Employee 001,0.1463000029325485,Low Risk,Low,Reporting Manager,2026-04-11 03:04:16
-Employee 001,0.1023000031709671,Low Risk,Low,Reporting Manager,2026-04-11 03:08:24
-Employee 005,0.1023000031709671,Low Risk,Low,Reporting Manager,2026-04-15 12:07:09
-Employee 001,0.1023000031709671,Low Risk,Low,Reporting Manager,2026-04-15 12:19:25
+Employee Name,Probability,Risk Level,Priority,HR Owner,Timestamp,Risk Score,Predicted Risk Score
+Employee 001,0.1463000029325485,Low Risk,Low,Reporting Manager,2026-04-11 03:04:16,,
+Employee 001,0.1023000031709671,Low Risk,Low,Reporting Manager,2026-04-11 03:08:24,,
+Employee 005,0.1023000031709671,Low Risk,Low,Reporting Manager,2026-04-15 12:07:09,,
+Employee 001,0.1023000031709671,Low Risk,Low,Reporting Manager,2026-04-15 12:19:25,,
+Employee 002,0.0046000001020729,Low Risk,Critical,Reporting Manager,2026-05-18 11:31:19,,
+Employee 001,0.0043999999761581,Low Risk,Critical,Reporting Manager,2026-05-18 13:11:29,,
+Employee 006,0.0043999999761581,Low Risk,Critical,Reporting Manager,2026-05-18 13:13:19,,
+Employee 006,0.0043999999761581,Low Risk,Critical,Reporting Manager,2026-05-18 13:13:44,,
+Employee 001,0.0043999999761581,Low Risk,High,Reporting Manager,2026-05-18 23:08:46,,
+Nandish,0.0043999999761581,Low Risk,High,Reporting Manager,2026-05-18 23:12:09,,
+Madesha,0.0043999999761581,Low Risk,High,Reporting Manager,2026-05-18 23:12:59,,
+Madesha,0.0038000000640749,Low Risk,Medium,Reporting Manager,2026-05-18 23:14:07,,
+EMPLOYEE 006,0.0038000000640749,Low Risk,Medium,Reporting Manager,2026-05-18 23:14:37,,
+Employee 001,0.0043999999761581,Low Risk,High,Reporting Manager,2026-05-19 11:54:58,,
+Employee 001,0.0043999999761581,Low Risk,High,Reporting Manager,2026-05-19 11:56:32,,
+Employee 001,0.0043999999761581,Low Risk,High,Reporting Manager,2026-05-19 12:03:56,,
+Employee 001,0.0043999999761581,Low Risk,High,Reporting Manager,2026-05-19 12:05:22,,
+Employee 001,0.0043999999761581,Low Risk,High,Reporting Manager,2026-05-19 12:09:26,,
+Emp1,0.0043999999761581,Low Risk,High,Reporting Manager,2026-05-19 12:13:49,,
+Employee 001,0.0043999999761581,Low Risk,High,Reporting Manager,2026-05-19 12:19:44,,
+Employee 001,0.0043999999761581,Low Risk,High,Reporting Manager,2026-05-19 12:22:25,,
+Employee 001,0.0043999999761581,Low Risk,High,Reporting Manager,2026-05-19 12:23:52,,
+Employee 001,0.0043999999761581,Low Risk,High,Reporting Manager,2026-05-19 12:25:37,,
+Employee 001,0.44%,Low Risk,High,Reporting Manager,2026-05-19 12:28:46,,
+Employee 001,0%,Low Risk,High,Reporting Manager,2026-05-19 12:34:42,,
+Employee 001,0.44%,Low Risk,High,Reporting Manager,2026-05-19 12:38:27,,
+Employee 001,0.44%,Low Risk,High,Reporting Manager,2026-05-19 12:41:29,,
+Employee 001,0.44%,Low Risk,High,Reporting Manager,2026-05-19 12:46:35,,
+Employee247,0.48%,Low Risk,Low,Reporting Manager,2026-05-19 12:50:07,,
+Employee999,0.99%,Low Risk,Critical,Reporting Manager,2026-05-19 12:53:03,,
+Employee 001,0.44%,Low Risk,High,Reporting Manager,2026-05-19 13:05:04,,
+Employee 001,0.44%,Low Risk,High,Reporting Manager,2026-05-19 13:11:56,,
+Employee 001,0.44%,Low Risk,High,Reporting Manager,2026-05-19 13:25:57,,
+Employee999,0.42%,Low Risk,High,Reporting Manager,2026-05-19 13:28:57,,
+Employee999,0.94%,Low Risk,Critical,Reporting Manager,2026-05-19 13:32:03,,
+Employee 001,0.44%,Low Risk,High,Reporting Manager,2026-05-19 13:51:53,,
+Employee 001,0.44%,Low Risk,High,Reporting Manager,2026-05-19 21:18:08,,
+Employee 001,0.44%,Low Risk,High,Reporting Manager,2026-05-19 21:42:44,,
+Employee 001,0.44%,Low Risk,High,Reporting Manager,2026-05-19 21:48:11,,
+Employee 1319,1.20%,Low Risk,Critical,Reporting Manager,2026-05-20 20:22:12,,
+Employee 741,0.86%,Low Risk,Critical,Reporting Manager,2026-05-20 20:23:07,,
+Employee 145,1.04%,Low Risk,Critical,Reporting Manager,2026-05-20 20:23:40,,
+Employee 1319,1.20%,High Risk,Critical,HR Manager,2026-05-20 20:27:07,104.2,
+Employee 1360,2.07%,High Risk,Critical,HR Manager,2026-05-20 20:31:01,100.07,
+Employee 68,0.41%,High Risk,Critical,HR Manager,2026-05-20 20:31:47,50.41,
+Employee 68,0.41%,High Risk,Critical,HR Manager,2026-05-20 20:32:08,50.41,
+Employee 856,0.93%,Medium Risk,High,Team Lead + HR Executive,2026-05-20 20:34:18,41.93,
+Employee 1496,1.00%,Medium Risk,High,Team Lead + HR Executive,2026-05-20 20:34:39,39.0,
+Employee 495,0.60%,Low Risk,Medium,Reporting Manager,2026-05-20 20:35:31,20.6,
+Employee 791,0.14%,Low Risk,Low,Reporting Manager,2026-05-20 20:38:53,0.14,
+Employee 1621,1.83%,Medium Risk,Medium,Team Lead + HR Executive,2026-05-20 20:39:13,23.83,
+Employee 787,0.57%,High Risk,High,HR Manager,2026-05-20 20:39:35,75.57,
+Employee 787,0.57%,High Risk,High,HR Manager,2026-05-20 23:02:16,75.57,
+Employee 1319,1.20%,High Risk,Critical,HR Manager,2026-05-21 11:01:36,104.2,
+Employee 001,0.44%,Medium Risk,High,Team Lead + HR Executive,2026-05-21 11:03:19,37.44,
+Employee 1606,0.63%,Medium Risk,High,Team Lead + HR Executive,2026-05-21 11:03:32,36.63,
+Employee 895,0.38%,Low Risk,Medium,Reporting Manager,2026-05-21 11:03:50,20.38,
+Kayla White,0.75%,Low Risk,Medium,Reporting Manager,2026-05-21 11:18:02,21.75,
+Employee 376,0.72%,High Risk,Critical,HR Manager,2026-05-21 11:26:54,103.72,
+Employee 248,0.56%,High Risk,Critical,HR Manager,2026-05-21 11:37:59,103.56,
+Rachel Padilla,0.81%,Medium Risk,Critical,Team Lead + HR Executive,2026-05-21 11:38:16,40.81,
+Rachel Padilla,0.81%,Medium Risk,Critical,Team Lead + HR Executive,2026-05-21 11:38:21,40.81,
+Employee 248,1%,High Risk,Critical,HR Manager,2026-05-21 11:59:51,103.56,
+Employee 992,2%,Low Risk,Low,Reporting Manager,2026-05-21 12:08:06,9.97,
+Employee 2018,0%,Low Risk,Low,Reporting Manager,2026-05-21 12:08:52,32.17,
+Employee 622,100%,High Risk,Critical,HR Manager,2026-05-21 12:13:46,185.99,
+Employee 959,100%,High Risk,Critical,HR Manager,2026-05-21 12:17:11,187.82,
+Employee 4,86%,High Risk,Critical,HR Manager,2026-05-21 12:27:09,,116.58
+Employee 79,2%,Low Risk,Low,Reporting Manager,2026-05-21 12:27:27,,24.35
+Employee 426,2%,Low Risk,Low,Reporting Manager,2026-05-21 12:27:48,,31.54
+Employee 944,7%,Low Risk,Low,Reporting Manager,2026-05-21 12:28:09,,39.07
+Employee 55,100%,High Risk,Critical,HR Manager,2026-05-21 12:30:23,,138.66
+Employee 291,96%,High Risk,Critical,HR Manager,2026-05-21 12:30:46,,119.19
+Employee 401,68%,High Risk,Critical,HR Manager,2026-05-21 12:31:07,,93.4
+Employee 762,8%,Low Risk,Low,Reporting Manager,2026-05-21 12:31:36,,23.77
+Employee 701,97%,High Risk,Critical,HR Manager,2026-05-21 12:31:52,,116.73
+Employee 970,99%,High Risk,Critical,HR Manager,2026-05-21 12:32:24,,138.12
+Employee 1273,100%,High Risk,Critical,HR Manager,2026-05-21 12:32:46,,130.5
+Employee 5,18%,Low Risk,Low,Reporting Manager,2026-05-21 12:34:06,,38.48
+Employee 8,0%,Low Risk,Low,Reporting Manager,2026-05-21 14:20:12,,18.38
+Employee 60,4%,Low Risk,Low,Reporting Manager,2026-05-21 14:20:25,,28.14
+Employee 179,1%,Low Risk,Low,Reporting Manager,2026-05-21 14:20:40,,15.95
+Employee 496,4%,Low Risk,Low,Reporting Manager,2026-05-21 14:21:10,,27.46
+Employee 155,7%,Low Risk,Low,Reporting Manager,2026-05-21 14:28:29,,30.55
+Employee 397,5%,Low Risk,Low,Reporting Manager,2026-05-21 14:28:40,,25.39
+Employee 682,5%,Low Risk,Low,Reporting Manager,2026-05-21 14:28:53,,30.65
+Employee 1037,96%,High Risk,Critical,HR Manager,2026-05-21 14:29:18,,135.2
+Employee 1143,1%,Low Risk,Low,Reporting Manager,2026-05-21 14:29:28,,31.06
+Employee 1460,9%,Low Risk,Low,Reporting Manager,2026-05-21 14:29:42,,54.43
+Employee 2057,2%,Low Risk,Low,Reporting Manager,2026-05-21 14:29:56,,24.12
+Rachel Padilla,24%,Low Risk,Low,Reporting Manager,2026-05-21 14:31:09,,64.48
+Elizabeth Collins,71%,High Risk,Critical,HR Manager,2026-05-21 14:31:44,,82.98
+Employee 001,89%,High Risk,Critical,HR Manager,2026-05-21 14:36:55,,125.96
+Brian Villa,7%,Low Risk,Low,Reporting Manager,2026-05-21 14:37:20,,33.23
+Employee 001,33%,Low Risk,Low,Reporting Manager,2026-05-21 14:45:51,,69.71
+Employee 83,0%,Low Risk,Low,Reporting Manager,2026-05-21 14:48:45,,8.3
+Employee 83,3%,Low Risk,Low,Reporting Manager,2026-05-21 14:49:09,,34.58
+Employee 245,6%,Low Risk,Low,Reporting Manager,2026-05-21 14:49:30,,13.51
+Kayla White,14%,Low Risk,Low,Reporting Manager,2026-05-21 14:50:01,,35.26
+Employee 622,100%,High Risk,Critical,HR Manager,2026-05-21 14:59:57,,140.99
+Employee 1494,100%,High Risk,Critical,HR Manager,2026-05-21 15:00:08,,151.97
+Employee 467,48%,Medium Risk,Medium,Team Lead + HR Executive,2026-05-21 15:00:16,,66.22
+Employee 1258,44%,Medium Risk,Medium,Team Lead + HR Executive,2026-05-21 15:00:24,,80.29
+Employee 90,68%,High Risk,Critical,HR Manager,2026-05-21 15:00:35,,103.19
+Edwin Owens,1%,Low Risk,Low,Reporting Manager,2026-05-21 15:02:30,,21.51
+Employee 001,33%,Low Risk,Low,Reporting Manager,2026-05-21 15:10:00,,69.71
+Employee 001,33%,Low Risk,Low,Reporting Manager,2026-05-21 15:11:11,,69.71
+Employee 001,33%,Low Risk,Low,Reporting Manager,2026-05-21 15:13:22,,69.71
+Employee 1494,100%,High Risk,Critical,HR Manager,2026-05-21 15:13:33,,151.97
+Christopher Hernandez,2%,Low Risk,Low,Reporting Manager,2026-05-21 15:13:57,,1.97
+Christopher Hernandez,2%,Low Risk,Low,Reporting Manager,2026-05-21 18:47:39,,1.97
+Employee 1258,44%,Medium Risk,Medium,Team Lead + HR Executive,2026-05-21 18:49:07,,80.29
+Employee 992,71%,High Risk,Critical,HR Manager,2026-05-21 21:38:00,,79.33
+Employee 63,94%,High Risk,Critical,HR Manager,2026-05-21 21:51:11,,102.28
+Employee 992,71%,High Risk,Critical,HR Manager,2026-05-21 21:56:15,,79.33
+Employee 401,68%,High Risk,Critical,HR Manager,2026-05-21 22:00:00,,93.26
+Employee 2022,36%,Medium Risk,Medium,Team Lead + HR Executive,2026-05-21 22:04:53,,45.91
+Employee 2022,36%,Medium Risk,Medium,Team Lead + HR Executive,2026-05-21 22:05:12,,45.91
+Employee 2022,36%,Medium Risk,Medium,Team Lead + HR Executive,2026-05-21 22:06:26,,45.91
+Employee 291,93%,High Risk,Critical,HR Manager,2026-05-21 22:11:15,,115.66
+Employee 1046,42%,Medium Risk,Medium,Team Lead + HR Executive,2026-05-21 22:22:11,,62.23
+Employee 2022,36%,Medium Risk,Medium,Team Lead + HR Executive,2026-05-21 22:25:06,,45.91
+Employee 565,55%,Medium Risk,Medium,Team Lead + HR Executive,2026-05-21 22:27:57,,92.3
+Employee 992,71%,High Risk,Critical,HR Manager,2026-05-21 22:35:10,,79.33
+Employee 2022,36%,Medium Risk,Medium,Team Lead + HR Executive,2026-05-21 22:40:17,,45.91
+Employee 913,100%,High Risk,Critical,HR Manager,2026-05-21 22:43:47,,150.0
+Employee 001,13%,Low Risk,Low,Reporting Manager,2026-05-21 22:50:58,,49.61
+Employee 1258,44%,Medium Risk,Medium,Team Lead + HR Executive,2026-05-22 08:50:33,,80.29
+Employee 1258,44%,Medium Risk,Medium,Team Lead + HR Executive,2026-05-22 08:54:13,,80.29
+Employee 1258,44%,Medium Risk,Medium,Team Lead + HR Executive,2026-05-22 09:09:27,,80.29
+Employee 957,34%,Low Risk,Low,Reporting Manager,2026-05-22 09:09:48,,58.14
+Employee 1700,14%,Low Risk,Low,Reporting Manager,2026-05-22 10:41:22,,29.49
+Employee 643,72%,High Risk,Critical,HR Manager,2026-05-22 14:05:24,,97.08
+Employee 622,100%,High Risk,Critical,HR Manager,2026-05-22 15:05:44,,140.99
+Employee 467,48%,Medium Risk,Medium,Team Lead + HR Executive,2026-05-27 13:28:52,,66.22
+Employee 1691,19%,Low Risk,Low,Reporting Manager,2026-05-27 13:29:00,,46.77
+Employee 163,100%,High Risk,Critical,HR Manager,2026-05-27 13:29:10,,144.63
+Employee 163,100%,High Risk,Critical,HR Manager,2026-05-27 13:29:40,,144.63
+Employee 001,13%,Low Risk,Low,Reporting Manager,2026-05-29 18:54:28,,49.61
+Employee 1275,40%,Medium Risk,Medium,Team Lead + HR Executive,2026-05-29 18:56:32,,69.59
+Selected Employee,13%,Low Risk,Low,Reporting Manager,2026-05-29 19:02:15,,46.96
+Selected Employee,16%,Low Risk,Low,Reporting Manager,2026-05-29 19:07:26,,71.52
+Employee 992,71%,High Risk,Critical,HR Manager,2026-05-29 19:07:36,,79.33
+Employee 913,100%,High Risk,Critical,HR Manager,2026-05-29 19:12:22,,150.0
+Employee 992,71%,High Risk,Critical,HR Manager,2026-06-05 11:59:50,,79.33
+Employee 1933,44%,Medium Risk,Medium,Team Lead + HR Executive,2026-06-08 10:11:52,,56.19
+Employee 1933,44%,Medium Risk,Medium,Team Lead + HR Executive,2026-06-08 10:54:46,,56.19
+Employee 1539,54%,Medium Risk,Medium,Team Lead + HR Executive,2026-06-08 10:57:16,,84.54

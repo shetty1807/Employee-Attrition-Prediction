@@ -1,0 +1,27 @@
+EmployeeNumber,Attrition Probability,Predicted Risk Score,Department,JobRole,Age,MonthlyIncome,OverTime,JobSatisfaction,WorkLifeBalance,YearsSinceLastPromotion,DistanceFromHome
+467,64%,82.4,Sales,Sales Representative,47,2976,No,3,3,0,4
+90,64%,144.37,Research & Development,Research Scientist,36,3388,Yes,3,2,0,9
+1667,64%,128.64,Sales,Sales Executive,35,4581,Yes,4,4,6,12
+1391,63%,84.58,Sales,Sales Executive,51,10596,No,2,3,3,2
+643,62%,86.97,Research & Development,Laboratory Technician,24,2127,No,2,3,0,17
+744,60%,89.41,Research & Development,Laboratory Technician,44,3708,No,3,3,1,24
+954,57%,93.64,Sales,Sales Executive,40,9705,No,2,2,0,10
+1739,56%,71.3,Sales,Sales Executive,32,9610,No,3,1,0,19
+720,52%,112.91,Sales,Sales Executive,24,4577,No,3,3,2,3
+752,48%,119.06,Research & Development,Research Scientist,42,2759,Yes,3,3,2,19
+934,48%,78.06,Research & Development,Laboratory Technician,34,2008,No,2,3,1,10
+144,46%,63.95,Research & Development,Laboratory Technician,22,2871,No,4,3,0,15
+1818,46%,128.78,Human Resources,Human Resources,26,2148,Yes,2,3,1,20
+1333,44%,118.8,Research & Development,Laboratory Technician,44,2362,No,1,4,1,3
+1198,44%,76.77,Research & Development,Laboratory Technician,20,3033,No,3,2,1,3
+1448,43%,83.28,Research & Development,Research Scientist,41,2127,Yes,3,2,0,5
+1908,42%,69.06,Sales,Sales Executive,36,5507,No,2,1,1,17
+1297,42%,83.02,Research & Development,Laboratory Technician,51,2838,No,3,2,7,6
+1893,41%,86.47,Research & Development,Research Scientist,26,2933,Yes,3,2,1,1
+331,41%,121.36,Research & Development,Laboratory Technician,32,3730,Yes,3,1,1,1
+910,40%,71.71,Human Resources,Human Resources,33,2277,Yes,2,4,0,3
+2021,39%,71.24,Sales,Sales Representative,21,2380,Yes,1,3,1,5
+1646,39%,68.68,Research & Development,Research Scientist,24,3760,Yes,4,3,1,2
+1030,39%,56.66,Research & Development,Laboratory Technician,50,2380,No,4,3,0,9
+1070,37%,56.43,Sales,Sales Executive,54,10686,No,3,3,7,2
+1753,36%,53.78,Research & Development,Healthcare Representative,29,6294,Yes,3,4,0,1
